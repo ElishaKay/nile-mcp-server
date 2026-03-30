@@ -33,6 +33,10 @@ A Model Context Protocol (MCP) server implementation for Nile database platform.
 - **Environment Management**: Automatic loading of environment variables from .env file
 - **Input Validation**: Schema-based input validation using Zod
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/niledatabase-nile-mcp-server).
+
 ## Installation
 
 Install the stable version:
